@@ -70,6 +70,20 @@
   "repoPath": "kxq/art/eventcg/4p/4pcgletter.webp"
  },
  {
+  "base": "4PCGBackground",
+  "cat": "eventcg",
+  "char": "4P",
+  "charCn": "四人",
+  "group": "4PCGBackground",
+  "label": "",
+  "frames": 2,
+  "cols": 2,
+  "rows": 1,
+  "fw": 554,
+  "fh": 400,
+  "repoPath": "kxq/art/eventcg/4p/4pcgbackground.webp"
+ },
+ {
   "base": "4PCG_-crossingjudgment",
   "cat": "eventcg",
   "char": "4P",
@@ -4706,7 +4720,7 @@
  {
   "base": "MisuyukiCG(Miser200)",
   "cat": "hcg",
-  "char": "Misuyuki",
+  "char": "Miyuki",
   "charCn": "美雪",
   "group": "Miser200",
   "label": "乳交",
@@ -4720,7 +4734,7 @@
  {
   "base": "MisuyukiCGJust200",
   "cat": "hcg",
-  "char": "Misuyuki",
+  "char": "Miyuki",
   "charCn": "美雪",
   "group": "Just200",
   "label": "口交",
@@ -4734,7 +4748,7 @@
  {
   "base": "MisuyukiCGSky200",
   "cat": "hcg",
-  "char": "Misuyuki",
+  "char": "Miyuki",
   "charCn": "美雪",
   "group": "Sky200",
   "label": "后入（正面）",
@@ -6174,6 +6188,20 @@
   "repoPath": "kxq/art/eventcg/yui/yui_cg5.webp"
  },
  {
+  "base": "Yui CG5_map",
+  "cat": "eventcg",
+  "char": "Yui",
+  "charCn": "结衣",
+  "group": "Yui CG5_map",
+  "label": "胸部特写",
+  "frames": 1,
+  "cols": 1,
+  "rows": 1,
+  "fw": 600,
+  "fh": 400,
+  "repoPath": "kxq/art/eventcg/yui/yui_cg5_map.webp"
+ },
+ {
   "base": "Yui CG5_se",
   "cat": "eventcg",
   "char": "Yui",
@@ -6423,7 +6451,7 @@
   "rows": 1,
   "fw": 1280,
   "fh": 960,
-  "repoPath": "kxq/art/bust/badgal/gal_b.webp",
+  "repoPath": "kxq/art/bust/badgal/e_bad_gal_b.webp",
   "expressions": [
    {
     "key": "default",
@@ -6445,7 +6473,7 @@
   "rows": 1,
   "fw": 1280,
   "fh": 960,
-  "repoPath": "kxq/art/bust/badgal/gal_c.webp",
+  "repoPath": "kxq/art/bust/badgal/e_bad_gal_c.webp",
   "expressions": [
    {
     "key": "default",
@@ -6467,7 +6495,7 @@
   "rows": 1,
   "fw": 1280,
   "fh": 960,
-  "repoPath": "kxq/art/bust/badgal/gal_d.webp",
+  "repoPath": "kxq/art/bust/badgal/e_bad_gal_d.webp",
   "expressions": [
    {
     "key": "default",
@@ -6489,7 +6517,7 @@
   "rows": 1,
   "fw": 1280,
   "fh": 960,
-  "repoPath": "kxq/art/bust/badgal/gal.webp",
+  "repoPath": "kxq/art/bust/badgal/e_bad_gal.webp",
   "expressions": [
    {
     "key": "default",
@@ -6511,7 +6539,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/candyshop/shop_b.webp",
+  "repoPath": "kxq/art/bust/candyshop/e_candy_shop_b.webp",
   "expressions": [
    {
     "key": "default",
@@ -6539,7 +6567,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/candyshop/shop_c.webp",
+  "repoPath": "kxq/art/bust/candyshop/e_candy_shop_c.webp",
   "expressions": [
    {
     "key": "default",
@@ -6567,7 +6595,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/candyshop/shop_d.webp",
+  "repoPath": "kxq/art/bust/candyshop/e_candy_shop_d.webp",
   "expressions": [
    {
     "key": "default",
@@ -6595,7 +6623,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/candyshop/shop_e.webp",
+  "repoPath": "kxq/art/bust/candyshop/e_candy_shop_e.webp",
   "expressions": [
    {
     "key": "default",
@@ -6623,7 +6651,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/candyshop/shop.webp",
+  "repoPath": "kxq/art/bust/candyshop/e_candy_shop.webp",
   "expressions": [
    {
     "key": "default",
@@ -6645,7 +6673,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/father/default.webp",
+  "repoPath": "kxq/art/bust/father/e_father.webp",
   "expressions": [
    {
     "key": "default",
@@ -6667,7 +6695,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/fisherwoman/b.webp",
+  "repoPath": "kxq/art/bust/fisherwoman/e_fisherwoman_b.webp",
   "expressions": [
    {
     "key": "default",
@@ -6689,7 +6717,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/fisherwoman/c.webp",
+  "repoPath": "kxq/art/bust/fisherwoman/e_fisherwoman_c.webp",
   "expressions": [
    {
     "key": "default",
@@ -6711,7 +6739,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/fisherwoman/d.webp",
+  "repoPath": "kxq/art/bust/fisherwoman/e_fisherwoman_d.webp",
   "expressions": [
    {
     "key": "default",
@@ -6733,7 +6761,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/fisherwoman/e.webp",
+  "repoPath": "kxq/art/bust/fisherwoman/e_fisherwoman_e.webp",
   "expressions": [
    {
     "key": "default",
@@ -6755,7 +6783,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/fisherwoman/default.webp",
+  "repoPath": "kxq/art/bust/fisherwoman/e_fisherwoman.webp",
   "expressions": [
    {
     "key": "default",
@@ -6777,7 +6805,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/gachaman/default.webp",
+  "repoPath": "kxq/art/bust/gachaman/e_gachaman.webp",
   "expressions": [
    {
     "key": "default",
@@ -6799,7 +6827,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/gnome/b.webp",
+  "repoPath": "kxq/art/bust/gnome/e_gnome_b.webp",
   "expressions": [
    {
     "key": "default",
@@ -6821,7 +6849,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/gnome/c.webp",
+  "repoPath": "kxq/art/bust/gnome/e_gnome_c.webp",
   "expressions": [
    {
     "key": "default",
@@ -6843,7 +6871,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/gnome/d.webp",
+  "repoPath": "kxq/art/bust/gnome/e_gnome_d.webp",
   "expressions": [
    {
     "key": "default",
@@ -6865,7 +6893,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/gnome/e.webp",
+  "repoPath": "kxq/art/bust/gnome/e_gnome_e.webp",
   "expressions": [
    {
     "key": "default",
@@ -6887,7 +6915,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/gnome/f.webp",
+  "repoPath": "kxq/art/bust/gnome/e_gnome_f.webp",
   "expressions": [
    {
     "key": "default",
@@ -6909,7 +6937,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/gnome/g.webp",
+  "repoPath": "kxq/art/bust/gnome/e_gnome_g.webp",
   "expressions": [
    {
     "key": "default",
@@ -6931,7 +6959,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/gnome/default.webp",
+  "repoPath": "kxq/art/bust/gnome/e_gnome.webp",
   "expressions": [
    {
     "key": "default",
@@ -6953,7 +6981,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/insect/mania_b.webp",
+  "repoPath": "kxq/art/bust/insect/e_insect_mania_b.webp",
   "expressions": [
    {
     "key": "default",
@@ -6975,7 +7003,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/insect/mania_c.webp",
+  "repoPath": "kxq/art/bust/insect/e_insect_mania_c.webp",
   "expressions": [
    {
     "key": "default",
@@ -6997,7 +7025,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/insect/mania_d.webp",
+  "repoPath": "kxq/art/bust/insect/e_insect_mania_d.webp",
   "expressions": [
    {
     "key": "default",
@@ -7019,7 +7047,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/insect/mania_e.webp",
+  "repoPath": "kxq/art/bust/insect/e_insect_mania_e.webp",
   "expressions": [
    {
     "key": "default",
@@ -7041,7 +7069,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/insect/mania_f.webp",
+  "repoPath": "kxq/art/bust/insect/e_insect_mania_f.webp",
   "expressions": [
    {
     "key": "default",
@@ -7063,7 +7091,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/insect/mania_g.webp",
+  "repoPath": "kxq/art/bust/insect/e_insect_mania_g.webp",
   "expressions": [
    {
     "key": "default",
@@ -7085,7 +7113,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/insect/mania.webp",
+  "repoPath": "kxq/art/bust/insect/e_insect_mania.webp",
   "expressions": [
    {
     "key": "default",
@@ -7107,7 +7135,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/kagami/b.webp",
+  "repoPath": "kxq/art/bust/kagami/e_kagami_b.webp",
   "expressions": [
    {
     "key": "default",
@@ -7129,7 +7157,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/kagami/c.webp",
+  "repoPath": "kxq/art/bust/kagami/e_kagami_c.webp",
   "expressions": [
    {
     "key": "default",
@@ -7157,7 +7185,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/kagami/d.webp",
+  "repoPath": "kxq/art/bust/kagami/e_kagami_d.webp",
   "expressions": [
    {
     "key": "default",
@@ -7185,7 +7213,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/kagami/f.webp",
+  "repoPath": "kxq/art/bust/kagami/e_kagami_f.webp",
   "expressions": [
    {
     "key": "default",
@@ -7213,7 +7241,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/kagami/g.webp",
+  "repoPath": "kxq/art/bust/kagami/e_kagami_g.webp",
   "expressions": [
    {
     "key": "default",
@@ -7241,7 +7269,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/kagami/h.webp",
+  "repoPath": "kxq/art/bust/kagami/e_kagami_h.webp",
   "expressions": [
    {
     "key": "default",
@@ -7263,7 +7291,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/kagami/default.webp",
+  "repoPath": "kxq/art/bust/kagami/e_kagami.webp",
   "expressions": [
    {
     "key": "default",
@@ -7291,7 +7319,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/menko/man_2.webp",
+  "repoPath": "kxq/art/bust/menko/e_menko_man_2.webp",
   "expressions": [
    {
     "key": "default",
@@ -7313,7 +7341,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/menko/man_3.webp",
+  "repoPath": "kxq/art/bust/menko/e_menko_man_3.webp",
   "expressions": [
    {
     "key": "default",
@@ -7335,7 +7363,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/menko/man.webp",
+  "repoPath": "kxq/art/bust/menko/e_menko_man.webp",
   "expressions": [
    {
     "key": "default",
@@ -7357,7 +7385,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/telephone_1.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_telephone_1.webp",
   "expressions": [
    {
     "key": "default",
@@ -7379,7 +7407,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/telephone_2.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_telephone_2.webp",
   "expressions": [
    {
     "key": "default",
@@ -7401,7 +7429,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/telephone_3.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_telephone_3.webp",
   "expressions": [
    {
     "key": "default",
@@ -7423,7 +7451,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/telephone_4.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_telephone_4.webp",
   "expressions": [
    {
     "key": "default",
@@ -7445,7 +7473,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/telephone_5.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_telephone_5.webp",
   "expressions": [
    {
     "key": "default",
@@ -7467,7 +7495,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/telephone_6.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_telephone_6.webp",
   "expressions": [
    {
     "key": "default",
@@ -7489,7 +7517,7 @@
   "rows": 8,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/1.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_1.webp",
   "expressions": [
    {
     "key": "default",
@@ -7553,7 +7581,7 @@
   "rows": 8,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/2.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_2.webp",
   "expressions": [
    {
     "key": "default",
@@ -7617,7 +7645,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/3.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_3.webp",
   "expressions": [
    {
     "key": "default",
@@ -7639,7 +7667,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/4_swimsuit.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_4_swimsuit.webp",
   "expressions": [
    {
     "key": "default",
@@ -7661,7 +7689,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/4.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_4.webp",
   "expressions": [
    {
     "key": "default",
@@ -7683,7 +7711,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/5.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_5.webp",
   "expressions": [
    {
     "key": "default",
@@ -7705,7 +7733,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/6.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_6.webp",
   "expressions": [
    {
     "key": "default",
@@ -7727,7 +7755,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/7.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_7.webp",
   "expressions": [
    {
     "key": "default",
@@ -7749,7 +7777,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/8.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_8.webp",
   "expressions": [
    {
     "key": "default",
@@ -7771,7 +7799,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/9.webp",
+  "repoPath": "kxq/art/bust/miyuki/e_miyuki_9.webp",
   "expressions": [
    {
     "key": "default",
@@ -7793,7 +7821,7 @@
   "rows": 1,
   "fw": 11,
   "fh": 22,
-  "repoPath": "kxq/art/bust/misc/creampie.webp",
+  "repoPath": "kxq/art/bust/misc/e_ona_creampie.webp",
   "expressions": [
    {
     "key": "default",
@@ -7815,7 +7843,7 @@
   "rows": 1,
   "fw": 37,
   "fh": 52,
-  "repoPath": "kxq/art/bust/misc/default.webp",
+  "repoPath": "kxq/art/bust/misc/e_pee.webp",
   "expressions": [
    {
     "key": "default",
@@ -7837,7 +7865,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/10.webp",
+  "repoPath": "kxq/art/bust/rion/e_rion_10.webp",
   "expressions": [
    {
     "key": "default",
@@ -7859,7 +7887,7 @@
   "rows": 1,
   "fw": 256,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/11.webp",
+  "repoPath": "kxq/art/bust/rion/e_rion_11.webp",
   "expressions": [
    {
     "key": "default",
@@ -7881,7 +7909,7 @@
   "rows": 6,
   "fw": 256,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/1.webp",
+  "repoPath": "kxq/art/bust/rion/e_rion_1.webp",
   "expressions": [
    {
     "key": "default",
@@ -7933,7 +7961,7 @@
   "rows": 11,
   "fw": 256,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/2.webp",
+  "repoPath": "kxq/art/bust/rion/e_rion_2.webp",
   "expressions": [
    {
     "key": "default",
@@ -8015,7 +8043,7 @@
   "rows": 1,
   "fw": 256,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/3.webp",
+  "repoPath": "kxq/art/bust/rion/e_rion_3.webp",
   "expressions": [
    {
     "key": "default",
@@ -8037,7 +8065,7 @@
   "rows": 1,
   "fw": 256,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/4.webp",
+  "repoPath": "kxq/art/bust/rion/e_rion_4.webp",
   "expressions": [
    {
     "key": "default",
@@ -8059,7 +8087,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/5.webp",
+  "repoPath": "kxq/art/bust/rion/e_rion_5.webp",
   "expressions": [
    {
     "key": "default",
@@ -8081,7 +8109,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/6.webp",
+  "repoPath": "kxq/art/bust/rion/e_rion_6.webp",
   "expressions": [
    {
     "key": "default",
@@ -8103,7 +8131,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/7.webp",
+  "repoPath": "kxq/art/bust/rion/e_rion_7.webp",
   "expressions": [
    {
     "key": "default",
@@ -8125,7 +8153,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/8.webp",
+  "repoPath": "kxq/art/bust/rion/e_rion_8.webp",
   "expressions": [
    {
     "key": "default",
@@ -8147,7 +8175,7 @@
   "rows": 1,
   "fw": 256,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/9.webp",
+  "repoPath": "kxq/art/bust/rion/e_rion_9.webp",
   "expressions": [
    {
     "key": "default",
@@ -8169,7 +8197,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/ejaculation_miyuki.webp",
+  "repoPath": "kxq/art/bust/misc/e_rubbing_ejaculation_miyuki.webp",
   "expressions": [
    {
     "key": "default",
@@ -8191,7 +8219,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/ejaculation_rion.webp",
+  "repoPath": "kxq/art/bust/misc/e_rubbing_ejaculation_rion.webp",
   "expressions": [
    {
     "key": "default",
@@ -8213,7 +8241,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/ejaculation_yui.webp",
+  "repoPath": "kxq/art/bust/misc/e_rubbing_ejaculation_yui.webp",
   "expressions": [
    {
     "key": "default",
@@ -8235,7 +8263,7 @@
   "rows": 7,
   "fw": 214,
   "fh": 460,
-  "repoPath": "kxq/art/bust/yui/1.webp",
+  "repoPath": "kxq/art/bust/yui/e_yui_1.webp",
   "expressions": [
    {
     "key": "default",
@@ -8293,7 +8321,7 @@
   "rows": 8,
   "fw": 214,
   "fh": 460,
-  "repoPath": "kxq/art/bust/yui/2.webp",
+  "repoPath": "kxq/art/bust/yui/e_yui_2.webp",
   "expressions": [
    {
     "key": "default",
@@ -8357,7 +8385,7 @@
   "rows": 1,
   "fw": 214,
   "fh": 460,
-  "repoPath": "kxq/art/bust/yui/3.webp",
+  "repoPath": "kxq/art/bust/yui/e_yui_3.webp",
   "expressions": [
    {
     "key": "default",
@@ -8379,7 +8407,7 @@
   "rows": 1,
   "fw": 214,
   "fh": 460,
-  "repoPath": "kxq/art/bust/yui/4_swimsuit.webp",
+  "repoPath": "kxq/art/bust/yui/e_yui_4_swimsuit.webp",
   "expressions": [
    {
     "key": "default",
@@ -8401,7 +8429,7 @@
   "rows": 1,
   "fw": 214,
   "fh": 460,
-  "repoPath": "kxq/art/bust/yui/4.webp",
+  "repoPath": "kxq/art/bust/yui/e_yui_4.webp",
   "expressions": [
    {
     "key": "default",
@@ -8423,7 +8451,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/yui/5.webp",
+  "repoPath": "kxq/art/bust/yui/e_yui_5.webp",
   "expressions": [
    {
     "key": "default",
@@ -8445,7 +8473,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/yui/6.webp",
+  "repoPath": "kxq/art/bust/yui/e_yui_6.webp",
   "expressions": [
    {
     "key": "default",
@@ -8467,7 +8495,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/yui/7.webp",
+  "repoPath": "kxq/art/bust/yui/e_yui_7.webp",
   "expressions": [
    {
     "key": "default",
@@ -8489,7 +8517,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/yui/8.webp",
+  "repoPath": "kxq/art/bust/yui/e_yui_8.webp",
   "expressions": [
    {
     "key": "default",
@@ -8511,7 +8539,7 @@
   "rows": 7,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/insect/2.webp",
+  "repoPath": "kxq/art/bust/insect/e_insectmania2.webp",
   "expressions": [
    {
     "key": "default",
@@ -8569,7 +8597,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/insect/3.webp",
+  "repoPath": "kxq/art/bust/insect/e_insectmania3.webp",
   "expressions": [
    {
     "key": "default",
@@ -8591,7 +8619,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/insect/4.webp",
+  "repoPath": "kxq/art/bust/insect/e_insectmania4.webp",
   "expressions": [
    {
     "key": "default",
@@ -8613,7 +8641,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/kagami/oha.webp",
+  "repoPath": "kxq/art/bust/kagami/e_kagami_oha.webp",
   "expressions": [
    {
     "key": "default",
@@ -8641,7 +8669,7 @@
   "rows": 7,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/kagami/2.webp",
+  "repoPath": "kxq/art/bust/kagami/e_kagami2.webp",
   "expressions": [
    {
     "key": "default",
@@ -8699,7 +8727,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/kagami/3.webp",
+  "repoPath": "kxq/art/bust/kagami/e_kagami3.webp",
   "expressions": [
    {
     "key": "default",
@@ -8721,7 +8749,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/kagami/4.webp",
+  "repoPath": "kxq/art/bust/kagami/e_kagami4.webp",
   "expressions": [
    {
     "key": "default",
@@ -8743,7 +8771,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/kagami/default.webp",
+  "repoPath": "kxq/art/bust/kagami/e_kagamiba.webp",
   "expressions": [
    {
     "key": "default",
@@ -8771,7 +8799,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/opa.webp",
+  "repoPath": "kxq/art/bust/misc/e_lori_opa.webp",
   "expressions": [
    {
     "key": "default",
@@ -8799,7 +8827,7 @@
   "rows": 7,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/2.webp",
+  "repoPath": "kxq/art/bust/misc/e_lori2.webp",
   "expressions": [
    {
     "key": "default",
@@ -8857,7 +8885,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/3.webp",
+  "repoPath": "kxq/art/bust/misc/e_lori3.webp",
   "expressions": [
    {
     "key": "default",
@@ -8879,7 +8907,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/4.webp",
+  "repoPath": "kxq/art/bust/misc/e_lori4.webp",
   "expressions": [
    {
     "key": "default",
@@ -8901,7 +8929,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/umi/2b.webp",
+  "repoPath": "kxq/art/bust/umi/e_umi2b.webp",
   "expressions": [
    {
     "key": "default",
@@ -8923,7 +8951,7 @@
   "rows": 7,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/umi/2.webp",
+  "repoPath": "kxq/art/bust/umi/e_umichu2.webp",
   "expressions": [
    {
     "key": "default",
@@ -8981,7 +9009,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/umi/default.webp",
+  "repoPath": "kxq/art/bust/umi/e_umichuopa.webp",
   "expressions": [
    {
     "key": "default",
@@ -9009,7 +9037,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/default.webp",
+  "repoPath": "kxq/art/bust/misc/ecandyba.webp",
   "expressions": [
    {
     "key": "default",
@@ -9031,7 +9059,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/default.webp",
+  "repoPath": "kxq/art/bust/misc/ecandypa.webp",
   "expressions": [
    {
     "key": "default",
@@ -9053,7 +9081,7 @@
   "rows": 4,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/2b.webp",
+  "repoPath": "kxq/art/bust/misc/ecandyshop2b.webp",
   "expressions": [
    {
     "key": "default",
@@ -9093,7 +9121,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/2c.webp",
+  "repoPath": "kxq/art/bust/misc/ecandyshop2c.webp",
   "expressions": [
    {
     "key": "default",
@@ -9121,7 +9149,7 @@
   "rows": 4,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/2.webp",
+  "repoPath": "kxq/art/bust/misc/ecandyshop2.webp",
   "expressions": [
    {
     "key": "default",
@@ -9161,7 +9189,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/default.webp",
+  "repoPath": "kxq/art/bust/misc/ecandyshopf.webp",
   "expressions": [
    {
     "key": "default",
@@ -9189,7 +9217,7 @@
   "rows": 1,
   "fw": 484,
   "fh": 346,
-  "repoPath": "kxq/art/bust/misc/3p.webp",
+  "repoPath": "kxq/art/bust/misc/ed_3p.webp",
   "expressions": [
    {
     "key": "default",
@@ -9211,7 +9239,7 @@
   "rows": 1,
   "fw": 145,
   "fh": 104,
-  "repoPath": "kxq/art/bust/misc/3p_tmb.webp",
+  "repoPath": "kxq/art/bust/misc/ed_3p_tmb.webp",
   "expressions": [
    {
     "key": "default",
@@ -9233,7 +9261,7 @@
   "rows": 1,
   "fw": 484,
   "fh": 346,
-  "repoPath": "kxq/art/bust/misc/4p.webp",
+  "repoPath": "kxq/art/bust/misc/ed_4p.webp",
   "expressions": [
    {
     "key": "default",
@@ -9255,7 +9283,7 @@
   "rows": 1,
   "fw": 145,
   "fh": 104,
-  "repoPath": "kxq/art/bust/misc/4p_tmb.webp",
+  "repoPath": "kxq/art/bust/misc/ed_4p_tmb.webp",
   "expressions": [
    {
     "key": "default",
@@ -9277,7 +9305,7 @@
   "rows": 1,
   "fw": 484,
   "fh": 346,
-  "repoPath": "kxq/art/bust/misc/akari.webp",
+  "repoPath": "kxq/art/bust/misc/ed_akari.webp",
   "expressions": [
    {
     "key": "default",
@@ -9299,7 +9327,7 @@
   "rows": 1,
   "fw": 145,
   "fh": 104,
-  "repoPath": "kxq/art/bust/misc/akari_tmb.webp",
+  "repoPath": "kxq/art/bust/misc/ed_akari_tmb.webp",
   "expressions": [
    {
     "key": "default",
@@ -9321,7 +9349,7 @@
   "rows": 1,
   "fw": 484,
   "fh": 346,
-  "repoPath": "kxq/art/bust/misc/kagami.webp",
+  "repoPath": "kxq/art/bust/misc/ed_kagami.webp",
   "expressions": [
    {
     "key": "default",
@@ -9343,7 +9371,7 @@
   "rows": 1,
   "fw": 145,
   "fh": 104,
-  "repoPath": "kxq/art/bust/misc/kagami_tmb.webp",
+  "repoPath": "kxq/art/bust/misc/ed_kagami_tmb.webp",
   "expressions": [
    {
     "key": "default",
@@ -9365,7 +9393,7 @@
   "rows": 1,
   "fw": 484,
   "fh": 346,
-  "repoPath": "kxq/art/bust/misc/miyuki.webp",
+  "repoPath": "kxq/art/bust/misc/ed_miyuki.webp",
   "expressions": [
    {
     "key": "default",
@@ -9387,7 +9415,7 @@
   "rows": 1,
   "fw": 145,
   "fh": 104,
-  "repoPath": "kxq/art/bust/misc/miyuki_tmb.webp",
+  "repoPath": "kxq/art/bust/misc/ed_miyuki_tmb.webp",
   "expressions": [
    {
     "key": "default",
@@ -9409,7 +9437,7 @@
   "rows": 1,
   "fw": 484,
   "fh": 346,
-  "repoPath": "kxq/art/bust/misc/mizuki.webp",
+  "repoPath": "kxq/art/bust/misc/ed_mizuki.webp",
   "expressions": [
    {
     "key": "default",
@@ -9431,7 +9459,7 @@
   "rows": 1,
   "fw": 145,
   "fh": 104,
-  "repoPath": "kxq/art/bust/misc/mizuki_tmb.webp",
+  "repoPath": "kxq/art/bust/misc/ed_mizuki_tmb.webp",
   "expressions": [
    {
     "key": "default",
@@ -9453,7 +9481,7 @@
   "rows": 1,
   "fw": 484,
   "fh": 346,
-  "repoPath": "kxq/art/bust/misc/rio.webp",
+  "repoPath": "kxq/art/bust/misc/ed_rio.webp",
   "expressions": [
    {
     "key": "default",
@@ -9475,7 +9503,7 @@
   "rows": 1,
   "fw": 145,
   "fh": 104,
-  "repoPath": "kxq/art/bust/misc/rio_tmb.webp",
+  "repoPath": "kxq/art/bust/misc/ed_rio_tmb.webp",
   "expressions": [
    {
     "key": "default",
@@ -9497,7 +9525,7 @@
   "rows": 1,
   "fw": 484,
   "fh": 346,
-  "repoPath": "kxq/art/bust/misc/sizuku.webp",
+  "repoPath": "kxq/art/bust/misc/ed_sizuku.webp",
   "expressions": [
    {
     "key": "default",
@@ -9519,7 +9547,7 @@
   "rows": 1,
   "fw": 145,
   "fh": 104,
-  "repoPath": "kxq/art/bust/misc/sizuku_tmb.webp",
+  "repoPath": "kxq/art/bust/misc/ed_sizuku_tmb.webp",
   "expressions": [
    {
     "key": "default",
@@ -9541,7 +9569,7 @@
   "rows": 1,
   "fw": 484,
   "fh": 346,
-  "repoPath": "kxq/art/bust/misc/suzuka.webp",
+  "repoPath": "kxq/art/bust/misc/ed_suzuka.webp",
   "expressions": [
    {
     "key": "default",
@@ -9563,7 +9591,7 @@
   "rows": 1,
   "fw": 145,
   "fh": 104,
-  "repoPath": "kxq/art/bust/misc/suzuka_tmb.webp",
+  "repoPath": "kxq/art/bust/misc/ed_suzuka_tmb.webp",
   "expressions": [
    {
     "key": "default",
@@ -9585,7 +9613,7 @@
   "rows": 1,
   "fw": 484,
   "fh": 346,
-  "repoPath": "kxq/art/bust/misc/yui.webp",
+  "repoPath": "kxq/art/bust/misc/ed_yui.webp",
   "expressions": [
    {
     "key": "default",
@@ -9607,7 +9635,7 @@
   "rows": 1,
   "fw": 145,
   "fh": 104,
-  "repoPath": "kxq/art/bust/misc/yui_tmb.webp",
+  "repoPath": "kxq/art/bust/misc/ed_yui_tmb.webp",
   "expressions": [
    {
     "key": "default",
@@ -9629,7 +9657,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/default.webp",
+  "repoPath": "kxq/art/bust/misc/einsectmaniab.webp",
   "expressions": [
    {
     "key": "default",
@@ -9651,7 +9679,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/default.webp",
+  "repoPath": "kxq/art/bust/misc/einsectmaniac.webp",
   "expressions": [
    {
     "key": "default",
@@ -9673,7 +9701,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/default.webp",
+  "repoPath": "kxq/art/bust/misc/einsectmaniad.webp",
   "expressions": [
    {
     "key": "default",
@@ -9695,7 +9723,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/default.webp",
+  "repoPath": "kxq/art/bust/misc/einsectmaniae.webp",
   "expressions": [
    {
     "key": "default",
@@ -9717,7 +9745,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/default.webp",
+  "repoPath": "kxq/art/bust/misc/einsectmaniaf.webp",
   "expressions": [
    {
     "key": "default",
@@ -9739,7 +9767,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/default.webp",
+  "repoPath": "kxq/art/bust/misc/einsectmaniag.webp",
   "expressions": [
    {
     "key": "default",
@@ -9761,7 +9789,7 @@
   "rows": 2,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/misc/default.webp",
+  "repoPath": "kxq/art/bust/misc/einsectmaniapa.webp",
   "expressions": [
    {
     "key": "default",
@@ -9789,7 +9817,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/cos1a.webp",
+  "repoPath": "kxq/art/bust/miyuki/emiyukicos1a.webp",
   "expressions": [
    {
     "key": "default",
@@ -9811,7 +9839,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/cos1b.webp",
+  "repoPath": "kxq/art/bust/miyuki/emiyukicos1b.webp",
   "expressions": [
    {
     "key": "default",
@@ -9833,7 +9861,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/cos1.webp",
+  "repoPath": "kxq/art/bust/miyuki/emiyukicos1.webp",
   "expressions": [
    {
     "key": "default",
@@ -9855,7 +9883,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/cos2a.webp",
+  "repoPath": "kxq/art/bust/miyuki/emiyukicos2a.webp",
   "expressions": [
    {
     "key": "default",
@@ -9877,7 +9905,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/cos2b.webp",
+  "repoPath": "kxq/art/bust/miyuki/emiyukicos2b.webp",
   "expressions": [
    {
     "key": "default",
@@ -9899,7 +9927,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/cos2.webp",
+  "repoPath": "kxq/art/bust/miyuki/emiyukicos2.webp",
   "expressions": [
    {
     "key": "default",
@@ -9921,7 +9949,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/cos2phone2.webp",
+  "repoPath": "kxq/art/bust/miyuki/emiyukicos2phone2.webp",
   "expressions": [
    {
     "key": "default",
@@ -9943,7 +9971,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/cos2phone3.webp",
+  "repoPath": "kxq/art/bust/miyuki/emiyukicos2phone3.webp",
   "expressions": [
    {
     "key": "default",
@@ -9965,7 +9993,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/cos2phone.webp",
+  "repoPath": "kxq/art/bust/miyuki/emiyukicos2phone.webp",
   "expressions": [
    {
     "key": "default",
@@ -9987,7 +10015,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/cosphone2.webp",
+  "repoPath": "kxq/art/bust/miyuki/emiyukicosphone2.webp",
   "expressions": [
    {
     "key": "default",
@@ -10009,7 +10037,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/cosphone3.webp",
+  "repoPath": "kxq/art/bust/miyuki/emiyukicosphone3.webp",
   "expressions": [
    {
     "key": "default",
@@ -10031,7 +10059,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/miyuki/cosphone.webp",
+  "repoPath": "kxq/art/bust/miyuki/emiyukicosphone.webp",
   "expressions": [
    {
     "key": "default",
@@ -10053,7 +10081,7 @@
   "rows": 1,
   "fw": 256,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/cos1a.webp",
+  "repoPath": "kxq/art/bust/rion/erioncos1a.webp",
   "expressions": [
    {
     "key": "default",
@@ -10075,7 +10103,7 @@
   "rows": 1,
   "fw": 256,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/cos1b.webp",
+  "repoPath": "kxq/art/bust/rion/erioncos1b.webp",
   "expressions": [
    {
     "key": "default",
@@ -10097,7 +10125,7 @@
   "rows": 1,
   "fw": 256,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/cos1.webp",
+  "repoPath": "kxq/art/bust/rion/erioncos1.webp",
   "expressions": [
    {
     "key": "default",
@@ -10119,7 +10147,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/cos2a.webp",
+  "repoPath": "kxq/art/bust/rion/erioncos2a.webp",
   "expressions": [
    {
     "key": "default",
@@ -10141,7 +10169,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/cos2b.webp",
+  "repoPath": "kxq/art/bust/rion/erioncos2b.webp",
   "expressions": [
    {
     "key": "default",
@@ -10163,7 +10191,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/cos2.webp",
+  "repoPath": "kxq/art/bust/rion/erioncos2.webp",
   "expressions": [
    {
     "key": "default",
@@ -10185,7 +10213,7 @@
   "rows": 1,
   "fw": 256,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/12.webp",
+  "repoPath": "kxq/art/bust/rion/erion12.webp",
   "expressions": [
    {
     "key": "default",
@@ -10207,7 +10235,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/rion/13.webp",
+  "repoPath": "kxq/art/bust/rion/erion13.webp",
   "expressions": [
    {
     "key": "default",
@@ -10229,7 +10257,7 @@
   "rows": 1,
   "fw": 150,
   "fh": 246,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_1.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_1.webp",
   "expressions": [
    {
     "key": "default",
@@ -10251,7 +10279,7 @@
   "rows": 1,
   "fw": 88,
   "fh": 144,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_10.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_10.webp",
   "expressions": [
    {
     "key": "default",
@@ -10273,7 +10301,7 @@
   "rows": 1,
   "fw": 62,
   "fh": 100,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_11.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_11.webp",
   "expressions": [
    {
     "key": "default",
@@ -10295,7 +10323,7 @@
   "rows": 1,
   "fw": 92,
   "fh": 153,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_12.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_12.webp",
   "expressions": [
    {
     "key": "default",
@@ -10317,7 +10345,7 @@
   "rows": 1,
   "fw": 94,
   "fh": 151,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_13.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_13.webp",
   "expressions": [
    {
     "key": "default",
@@ -10339,7 +10367,7 @@
   "rows": 1,
   "fw": 74,
   "fh": 158,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_14.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_14.webp",
   "expressions": [
    {
     "key": "default",
@@ -10361,7 +10389,7 @@
   "rows": 1,
   "fw": 105,
   "fh": 174,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_15.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_15.webp",
   "expressions": [
    {
     "key": "default",
@@ -10383,7 +10411,7 @@
   "rows": 1,
   "fw": 145,
   "fh": 221,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_16.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_16.webp",
   "expressions": [
    {
     "key": "default",
@@ -10405,7 +10433,7 @@
   "rows": 1,
   "fw": 169,
   "fh": 299,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_17.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_17.webp",
   "expressions": [
    {
     "key": "default",
@@ -10427,7 +10455,7 @@
   "rows": 1,
   "fw": 176,
   "fh": 395,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_18.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_18.webp",
   "expressions": [
    {
     "key": "default",
@@ -10449,7 +10477,7 @@
   "rows": 1,
   "fw": 116,
   "fh": 269,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_19.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_19.webp",
   "expressions": [
    {
     "key": "default",
@@ -10471,7 +10499,7 @@
   "rows": 1,
   "fw": 86,
   "fh": 116,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_2.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_2.webp",
   "expressions": [
    {
     "key": "default",
@@ -10493,7 +10521,7 @@
   "rows": 1,
   "fw": 137,
   "fh": 197,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_20.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_20.webp",
   "expressions": [
    {
     "key": "default",
@@ -10515,7 +10543,7 @@
   "rows": 1,
   "fw": 123,
   "fh": 240,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_21.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_21.webp",
   "expressions": [
    {
     "key": "default",
@@ -10537,7 +10565,7 @@
   "rows": 1,
   "fw": 148,
   "fh": 180,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_22.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_22.webp",
   "expressions": [
    {
     "key": "default",
@@ -10559,7 +10587,7 @@
   "rows": 1,
   "fw": 171,
   "fh": 191,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_23.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_23.webp",
   "expressions": [
    {
     "key": "default",
@@ -10581,7 +10609,7 @@
   "rows": 1,
   "fw": 152,
   "fh": 239,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_24.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_24.webp",
   "expressions": [
    {
     "key": "default",
@@ -10603,7 +10631,7 @@
   "rows": 1,
   "fw": 136,
   "fh": 285,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_25.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_25.webp",
   "expressions": [
    {
     "key": "default",
@@ -10625,7 +10653,7 @@
   "rows": 1,
   "fw": 201,
   "fh": 163,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_26.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_26.webp",
   "expressions": [
    {
     "key": "default",
@@ -10647,7 +10675,7 @@
   "rows": 1,
   "fw": 102,
   "fh": 186,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_27.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_27.webp",
   "expressions": [
    {
     "key": "default",
@@ -10669,7 +10697,7 @@
   "rows": 1,
   "fw": 93,
   "fh": 198,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_28.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_28.webp",
   "expressions": [
    {
     "key": "default",
@@ -10691,7 +10719,7 @@
   "rows": 1,
   "fw": 94,
   "fh": 161,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_29.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_29.webp",
   "expressions": [
    {
     "key": "default",
@@ -10713,7 +10741,7 @@
   "rows": 1,
   "fw": 92,
   "fh": 167,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_3.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_3.webp",
   "expressions": [
    {
     "key": "default",
@@ -10735,7 +10763,7 @@
   "rows": 1,
   "fw": 95,
   "fh": 143,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_30.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_30.webp",
   "expressions": [
    {
     "key": "default",
@@ -10757,7 +10785,7 @@
   "rows": 1,
   "fw": 58,
   "fh": 110,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_31.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_31.webp",
   "expressions": [
    {
     "key": "default",
@@ -10779,7 +10807,7 @@
   "rows": 1,
   "fw": 85,
   "fh": 128,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_32.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_32.webp",
   "expressions": [
    {
     "key": "default",
@@ -10801,7 +10829,7 @@
   "rows": 1,
   "fw": 91,
   "fh": 168,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_4.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_4.webp",
   "expressions": [
    {
     "key": "default",
@@ -10823,7 +10851,7 @@
   "rows": 1,
   "fw": 91,
   "fh": 140,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_5.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_5.webp",
   "expressions": [
    {
     "key": "default",
@@ -10845,7 +10873,7 @@
   "rows": 1,
   "fw": 105,
   "fh": 200,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_6.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_6.webp",
   "expressions": [
    {
     "key": "default",
@@ -10867,7 +10895,7 @@
   "rows": 1,
   "fw": 63,
   "fh": 135,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_7.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_7.webp",
   "expressions": [
    {
     "key": "default",
@@ -10889,7 +10917,7 @@
   "rows": 1,
   "fw": 110,
   "fh": 291,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_8.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_8.webp",
   "expressions": [
    {
     "key": "default",
@@ -10911,7 +10939,7 @@
   "rows": 1,
   "fw": 107,
   "fh": 112,
-  "repoPath": "kxq/art/bust/misc/onomatopoeia_9.webp",
+  "repoPath": "kxq/art/bust/misc/erotic_onomatopoeia_9.webp",
   "expressions": [
    {
     "key": "default",
@@ -10933,7 +10961,7 @@
   "rows": 1,
   "fw": 234,
   "fh": 184,
-  "repoPath": "kxq/art/bust/misc/1.webp",
+  "repoPath": "kxq/art/bust/misc/ev1.webp",
   "expressions": [
    {
     "key": "default",
@@ -10955,7 +10983,7 @@
   "rows": 1,
   "fw": 234,
   "fh": 184,
-  "repoPath": "kxq/art/bust/misc/1_2.webp",
+  "repoPath": "kxq/art/bust/misc/ev1_2.webp",
   "expressions": [
    {
     "key": "default",
@@ -10977,7 +11005,7 @@
   "rows": 1,
   "fw": 234,
   "fh": 184,
-  "repoPath": "kxq/art/bust/misc/1_3.webp",
+  "repoPath": "kxq/art/bust/misc/ev1_3.webp",
   "expressions": [
    {
     "key": "default",
@@ -10999,7 +11027,7 @@
   "rows": 1,
   "fw": 91,
   "fh": 400,
-  "repoPath": "kxq/art/bust/misc/1.webp",
+  "repoPath": "kxq/art/bust/misc/ev_1.webp",
   "expressions": [
    {
     "key": "default",
@@ -11021,7 +11049,7 @@
   "rows": 1,
   "fw": 745,
   "fh": 400,
-  "repoPath": "kxq/art/bust/misc/2.webp",
+  "repoPath": "kxq/art/bust/misc/ev_2.webp",
   "expressions": [
    {
     "key": "default",
@@ -11043,7 +11071,7 @@
   "rows": 1,
   "fw": 745,
   "fh": 400,
-  "repoPath": "kxq/art/bust/misc/3.webp",
+  "repoPath": "kxq/art/bust/misc/ev_3.webp",
   "expressions": [
    {
     "key": "default",
@@ -11065,7 +11093,7 @@
   "rows": 1,
   "fw": 214,
   "fh": 460,
-  "repoPath": "kxq/art/bust/yui/cos1a.webp",
+  "repoPath": "kxq/art/bust/yui/eyuicos1a.webp",
   "expressions": [
    {
     "key": "default",
@@ -11087,7 +11115,7 @@
   "rows": 1,
   "fw": 214,
   "fh": 460,
-  "repoPath": "kxq/art/bust/yui/cos1b.webp",
+  "repoPath": "kxq/art/bust/yui/eyuicos1b.webp",
   "expressions": [
    {
     "key": "default",
@@ -11109,7 +11137,7 @@
   "rows": 1,
   "fw": 214,
   "fh": 460,
-  "repoPath": "kxq/art/bust/yui/cos1.webp",
+  "repoPath": "kxq/art/bust/yui/eyuicos1.webp",
   "expressions": [
    {
     "key": "default",
@@ -11131,7 +11159,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/yui/cos2a.webp",
+  "repoPath": "kxq/art/bust/yui/eyuicos2a.webp",
   "expressions": [
    {
     "key": "default",
@@ -11153,7 +11181,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/yui/cos2b.webp",
+  "repoPath": "kxq/art/bust/yui/eyuicos2b.webp",
   "expressions": [
    {
     "key": "default",
@@ -11175,7 +11203,7 @@
   "rows": 1,
   "fw": 232,
   "fh": 460,
-  "repoPath": "kxq/art/bust/yui/cos2.webp",
+  "repoPath": "kxq/art/bust/yui/eyuicos2.webp",
   "expressions": [
    {
     "key": "default",
