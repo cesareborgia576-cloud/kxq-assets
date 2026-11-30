@@ -23,6 +23,6 @@
 - standing：75 张
 - room：90 张
 - ejac：18 张
-- bust：193 张
+- bust：155 张
 
-合计 653 张 sheet。
+合计 615 张 sheet。
